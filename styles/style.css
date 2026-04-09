@@ -1,0 +1,265 @@
+@import url("https://fonts.cdnfonts.com/css/fonseca");
+@import url("https://fonts.cdnfonts.com/css/open-sauce-one");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Open Sauce One", sans-serif;
+  font-weight: 500;
+  text-align: center;
+}
+.cabecalho {
+  background-image:
+    linear-gradient(#000000b3, #000000b3), url("../img/headersjs.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-align: center;
+  padding: 300px 0 0;
+  position: relative;
+}
+.titulo {
+  font-family: "Fonseca", sans-serif;
+  font-size: 85px;
+  font-weight: lighter;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  white-space: nowrap;
+}
+.cabecalho-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  background-color: #000000;
+  padding: 20px;
+}
+.menu {
+  font-family: "Fonseca", sans-serif;
+  font-size: 24px;
+  margin: auto;
+}
+.menu a {
+  padding: 20px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+.menu a:hover {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 5px;
+  transition: 350ms;
+}
+h3 {
+  font-size: 25px;
+  font-family: "Fonseca", sans-serif;
+  padding-bottom: 40px;
+}
+h4 {
+  font-size: 20px;
+  font-family: "Fonseca", sans-serif;
+  padding-bottom: 5px;
+}
+.preco {
+  font-size: 20px;
+  font-family: "Fonseca", sans-serif;
+  color: #5f5f5f;
+}
+.titulo-pg {
+  font-family: "Fonseca", sans-serif;
+  font-size: 50px;
+  font-weight: lighter;
+  padding-top: 40px;
+}
+.rodape {
+  color: #ffffff;
+  background-color: #000000;
+  font-weight: bolder;
+  text-align: center;
+  padding: 30px;
+}
+.rodape-p {
+  padding: 0;
+}
+.link-rodape {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+.link-rodape:hover {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 1px;
+  transition: 350ms;
+}
+img {
+  padding-top: 40px;
+  padding-bottom: 5px;
+  width: 300px;
+}
+.container-imagens {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.container-imagens2 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-bottom: 30px;
+}
+input[type="radio"] {
+  accent-color: #000000;
+}
+.form-botao {
+  width: 28%;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  font-family: "Fonseca", sans-serif;
+  font-weight: lighter;
+  font-size: 25px;
+  background-color: #000000;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+.form-botao:hover {
+  font-size: 28px;
+  transition: 350ms;
+  background-color: #ffffff;
+  color: #000000;
+  border: 3px solid #000000;
+}
+.form-botaoad {
+  width: 28%;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 0px;
+  margin-bottom: 25px;
+  font-family: "Fonseca", sans-serif;
+  font-weight: lighter;
+  font-size: 25px;
+  background-color: #000000;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+.form-botaoad:hover {
+  font-size: 28px;
+  transition: 350ms;
+  background-color: #ffffff;
+  color: #000000;
+  border: 3px solid #000000;
+}
+.form-botaopag{
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  font-family: "Fonseca", sans-serif;
+  font-weight: lighter;
+  font-size: 25px;
+  background-color: #000000;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+.form-botaopag:hover{
+  font-size: 28px;
+  transition: 350ms;
+  background-color: #ffffff;
+  color: #000000;
+  border: 3px solid #000000;
+}
+.container-quantidade {
+  padding-top: 25px;
+  font-size: 29px;
+  font-family: "Fonseca", sans-serif;
+}
+
+.final{
+  display: none;
+}
+
+input[type="number"] {
+  width: 50%;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-family: "Fonseca", sans-serif;
+  font-weight: lighter;
+  font-size: 25px;
+  background-color: #000000;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+input[type="number"]:hover {
+  font-size: 28px;
+  transition: 350ms;
+  background-color: #ffffff;
+  color: #000000;
+  border: 3px solid #000000;
+}
+.forma-pagamento {
+  font-size: 29px;
+  font-family: "Fonseca", sans-serif;
+}
+select {
+  width: 50%;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-family: "Fonseca", sans-serif;
+  font-weight: lighter;
+  font-size: 25px;
+  background-color: #000000;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+}
+select:hover {
+  font-size: 28px;
+  transition: 350ms;
+  background-color: #ffffff;
+  color: #000000;
+  border: 3px solid #000000;
+}
+
+.carrinho{
+  display: none;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  width: 28%;
+  border-radius: 10px;
+  box-shadow: 3px 3px 14px 2px #00000037;
+  padding: 25px;
+}
+.container-pagamento{
+  display: none;
+}
+p{
+  font-size: 20px;
+  font-family: "Fonseca", sans-serif;
+  padding-top: 3px;
+}
+.final{
+  display: none;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  width: 28%;
+  border-radius: 10px;
+  box-shadow: 3px 3px 14px 2px #00000037;
+  padding: 25px;
+}

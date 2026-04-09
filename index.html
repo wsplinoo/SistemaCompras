@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jerseys NHL</title>
+    <link
+      rel="shortcut icon"
+      href="./img/favicon-32x32.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <h1 class="titulo">
+        <a class="titulo">JERSEYS NHL</a>
+      </h1>
+      <div class="cabecalho-menu">
+        <nav class="menu">
+          <a href="./index.html" class="botao-inicio">INÍCIO</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <h1 class="titulo-pg">PRODUTOS DISPONÍVEIS</h1>
+      <div class="container-imagens">
+        <div>
+          <label class="form-rotulo">
+            <img src="./img/sjsazul.avif" />
+            <input type="radio" name="produto" id="produto" value="01" />
+            <h4>Jersey SAN JOSE SHARKS verde água.</h4>
+            <strong class="preco">R$250</strong>
+          </label>
+        </div>
+        <div>
+          <label class="form-rotulo">
+            <img src="./img/sjspreta.avif" />
+            <input type="radio" name="produto" id="produto" value="02" />
+            <h4>Jersey SAN JOSE SHARKS preta.</h4>
+            <strong class="preco">R$250</strong>
+          </label>
+        </div>
+        <div>
+          <label class="form-rotulo">
+            <img src="./img/sjscamisa.avif" />
+            <input type="radio" name="produto" id="produto" value="03" />
+            <h4>T-shirt SAN JOSE SHARKS verde água.</h4>
+            <strong class="preco">R$70</strong>
+          </label>
+        </div>
+      </div>
+      <div class="container-imagens2">
+        <label>
+          <img src="./img/mcsvermelha.jpg" />
+          <input type="radio" name="produto" id="produto" value="04" />
+          <h4>Jersey MONTRÉAL CANADIENS vermelha.</h4>
+          <strong class="preco">R$250</strong>
+        </label>
+        <div>
+          <img src="./img/mcsazul.avif" />
+          <input type="radio" name="produto" id="produto" value="05" />
+          <h4>Jersey MONTRÉAL CANADIENS azul.</h4>
+          <strong class="preco">R$250</strong>
+        </div>
+        <div>
+          <img src="./img/mcscamisa.avif" />
+          <input type="radio" name="produto" id="produto" value="06" />
+          <h4>T-shirt MONTRÉAL CANADIENS azul escuro.</h4>
+          <strong class="preco">R$70</strong>
+        </div>
+      </div>
+      <label class="container-quantidade">QUANTIDADE:</label><br />
+      <input type="number" id="quantidade" value="1" /> <br />
+
+      <button class="form-botaoad" onclick="adicionarCarrinho()">
+        ADICIONAR AO CARRINHO
+      </button>
+
+      <div class="carrinho">
+            <p id="nome-produto"></p>
+            <p id="quantidade-produto"></p>
+            <p id="preco-produto"></p>
+            <p id="valor-carrinho"></p>
+
+            <button class="form-botaopag" onclick="formaPagamento()">
+            FORMA DE PAGAMENTO
+            </button>
+      </div>
+
+      <div class="container-pagamento">
+          <p class="forma-pagamento">FORMA DE PAGAMENTO</p>
+          <select id="pagamento">
+            <option value="">Selecionar</option>
+            <option value="cartao">Cartão</option>
+            <option value="pix">Pix</option>
+            <option value="dinheiro">Dinheiro</option>
+          </select>
+          <br />
+          <button class="form-botao" onclick="comprarProdutos()">COMPRAR</button>
+      </div>
+      <div class="final">
+            <p id="total"></p>
+            <p id="texto"></p>
+      </div>
+    </main>
+    
+    <footer class="rodape">
+      <p class="rodape-p">&copy JERSEYS NHL. TODOS OS DIREITOS RESERVADOS!</p>
+      <p class="rodape-p">
+        para conhecer mais sobre mim,
+        <a
+          href="https://wsplinoo.github.io/Portfolio/"
+          class="link-rodape"
+          target="_blank"
+          >clique aqui.</a
+        >
+      </p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
